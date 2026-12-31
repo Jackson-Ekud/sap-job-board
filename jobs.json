@@ -1707,7 +1707,8 @@
    "period": "27.01.16 ~ 27.12.31",
    "client": "H사 (분당)",
    "module": "MM·LE (수출입)",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2026-12-31",
+   "addedAt": "2026-12-31 18:12"
   },
   {
    "src": "밴드 SAP ERP 프로젝트 안내",
@@ -1724,7 +1725,8 @@
    "period": "27.01 ~ 28.02~03",
    "client": "H사 차세대 (양재)",
    "module": "기준정보 BP · MM · SD",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2026-12-31",
+   "addedAt": "2026-12-31 18:12"
   },
   {
    "src": "밴드 SAPjob",
@@ -1741,7 +1743,8 @@
    "period": "즉시 ~ 27.03",
    "client": "H사 차세대 (양재)",
    "module": "기준정보·FI·SD",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2026-12-31",
+   "addedAt": "2026-12-31 18:12"
   },
   {
    "src": "밴드 SAPjob",
@@ -1758,7 +1761,8 @@
    "period": "26.11 ~ 27.09",
    "client": "L사 차세대 (서울역)",
    "module": "MM (물류)",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2026-12-31",
+   "addedAt": "2026-12-31 18:12"
   }
  ],
  "rateRefs": [
