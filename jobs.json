@@ -1,15 +1,15 @@
 {
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01 08:21",
+ "updatedAt": "2027-01-01 12:27",
  "first": "2026-12-31",
  "sources": [
   "잡코리아 (ABAP·SAP 개발 검색 1~2페이지, SAP 프리랜서 검색 전체 14건, 마감일은 상세에서 확인)",
   "원티드 (SAP 검색 전체 44건)",
   "인디드 (SAP 개발자 1페이지)",
-  "SAP잡 sapjob.co.kr (목록 1페이지 15건, 최종수정 45일 이내)"
+  "SAP잡 sapjob.co.kr (목록 1페이지 15건, 최종수정 45일 이내)",
+  "네이버 밴드 (SAPjob 12.28~01.01 글, CY SAP 컨설턴트 소싱, SAP ERP 프로젝트 안내, JOB SAP, ERP/SAP/ABAP프로젝트공유)"
  ],
  "missed": [
-  "네이버 밴드 4곳: 로그인이 풀려 있어 수집 불가 (기존 밴드 공고는 그대로 유지)",
   "사람인: 목록이 스크립트로 그려져 수집 불가",
   "원티드긱스·이랜서: 목록이 스크립트로 그려져 SAP 프로젝트를 읽을 수 없음"
  ],
@@ -846,7 +846,7 @@
    "period": "27.01~03 투입 ~ 약 2년",
    "client": "H사 차세대 (울산·용산)",
    "module": "ABAP · MM·PD · CBO 설계",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -952,7 +952,7 @@
   },
   {
    "src": "밴드 SAPjob",
-   "co": "이인협 외",
+   "co": "조이버스 외",
    "title": "K사 ERP 운영 — CO 개발컨설턴트 (표준·실제원가, 손익, 예산, IFRS18)",
    "cat": "모듈 개발·운영",
    "career": "고급↑",
@@ -969,7 +969,7 @@
   },
   {
    "src": "밴드 SAPjob",
-   "co": "이인협",
+   "co": "조이버스",
    "title": "L사 ERP 운영과제 — FI 개발컨설턴트",
    "cat": "모듈 개발·운영",
    "career": "고급↑",
@@ -986,7 +986,7 @@
   },
   {
    "src": "밴드 SAPjob",
-   "co": "이인협",
+   "co": "조이버스",
    "title": "S사 ERP 운영과제 — MM 개발컨설턴트",
    "cat": "모듈 개발·운영",
    "career": "8년차 이하",
@@ -1016,7 +1016,7 @@
    "period": "즉시 ~ 28.03 (PI 후 구축)",
    "client": "LX생활건강 (L사 차세대)",
    "module": "FI·CO·PS · FI 개발",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1033,7 +1033,7 @@
    "period": "27.02 ~ 연말, 이후 연 단위",
    "client": "LX판토스",
    "module": "BW·FI 운영 개컨",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1050,7 +1050,7 @@
    "period": "즉시 ~ 5~6개월",
    "client": "삼성전자 DS",
    "module": "FCM 개컨 (원가)",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1067,7 +1067,7 @@
    "period": "투입 후 연 단위",
    "client": "D제약사 (삼성동)",
    "module": "FI·CO·SD 개컨",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1084,7 +1084,7 @@
    "period": "27.01~02 ~ 27.10.15",
    "client": "바이오 H사",
    "module": "기준정보·SD·PP·QM 컨·개컨",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAP ERP 프로젝트 안내",
@@ -1118,7 +1118,7 @@
    "period": "27.01 중순 ~ 6~7개월",
    "client": "OO화학 (K사)",
    "module": "기준정보·CO·MM",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1169,7 +1169,7 @@
    "period": "27.01 ~ 28.12",
    "client": "S사 N-ERP (광화문)",
    "module": "FI (PI)",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1186,7 +1186,7 @@
    "period": "즉시 ~ 장기",
    "client": "C사 차세대 (강북)",
    "module": "PS",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1203,7 +1203,7 @@
    "period": "즉시 ~ 27.08 / 13개월",
    "client": "G사 ERP 차세대",
    "module": "기준정보 BP · TM",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "src": "밴드 SAPjob",
@@ -1586,7 +1586,7 @@
   },
   {
    "src": "밴드 SAPjob",
-   "co": "이인협",
+   "co": "조이버스",
    "title": "H사 차세대 ERP — 기준정보·FI·SD 컨설턴트",
    "cat": "컨설팅",
    "career": "고급↑",
@@ -1599,12 +1599,12 @@
    "period": "즉시 ~ 27.03",
    "client": "H사 차세대 (양재)",
    "module": "기준정보·FI·SD",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "addedAt": "2026-12-31 18:12"
   },
   {
    "src": "밴드 SAPjob",
-   "co": "이인협",
+   "co": "조이버스",
    "title": "L사 차세대 — MM 컨설턴트 (물류내수)",
    "cat": "컨설팅",
    "career": "고급↑",
@@ -1721,6 +1721,312 @@
    "client": "",
    "module": "FI·CO",
    "addedAt": "2027-01-01 08:21"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "온에스티",
+   "title": "J사 S/4HANA 신규 구축 — ABAP 개발 (SD·LE·MM·기준정보·CO·PP)",
+   "cat": "ABAP 개발",
+   "career": "경력",
+   "loc": "경기 과천",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631374#j-gwacheon",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.02 ~ 28.03 중순",
+   "client": "J사 (과천)",
+   "module": "ABAP · SD·LE·MM·CO·PP",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "온에스티",
+   "title": "L사 판매정산 구축 — ABAP 개발 (모듈 무관)",
+   "cat": "ABAP 개발",
+   "career": "경력",
+   "loc": "서울 마곡",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631374#l-settle",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 중순 ~ 27.02",
+   "client": "L사 (마곡)",
+   "module": "ABAP · 모듈 무관",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "블루어드",
+   "title": "ERP 구축 — ABAP 개발 (PS·PM(설비)·CO)",
+   "cat": "ABAP 개발",
+   "career": "특급",
+   "loc": "경기 판교",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631373#pangyo-abap",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.02~03 초 투입 (7.4~11MM)",
+   "client": "",
+   "module": "ABAP · PS·PM·CO",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "티에스컨설팅",
+   "title": "CO ABAP 운영 (1~2명)",
+   "cat": "ABAP 개발",
+   "career": "경력",
+   "loc": "경기 판교",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631372#pangyo-co",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 ~ 연 단위",
+   "client": "",
+   "module": "ABAP · CO",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "와이즈인소프트",
+   "title": "S사 개발 운영 — SCM 개발자",
+   "cat": "ABAP 개발",
+   "career": "중급",
+   "loc": "서울 시청",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631366#s-cityhall",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "즉시 ~ 연 단위",
+   "client": "S사 (시청)",
+   "module": "SCM 개발",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "티지소프트",
+   "title": "삼성물산 패션부문 운영 — SCM 개발컨설턴트",
+   "cat": "모듈 개발·운영",
+   "career": "중급",
+   "loc": "서울 삼성역",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631370",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 ~ 연 단위",
+   "client": "삼성물산 패션부문",
+   "module": "SCM 개컨",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "티에스컨설팅",
+   "title": "운영 — MM 개발컨설턴트 (PP 백업)",
+   "cat": "모듈 개발·운영",
+   "career": "경력",
+   "loc": "서울 역삼",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631372#yeoksam-mm",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 ~ 27.12 말",
+   "client": "",
+   "module": "MM 개컨 · PP",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "온에스티",
+   "title": "CO 운영 — CO 개발컨설턴트 또는 ABAP 가능 컨설턴트",
+   "cat": "모듈 개발·운영",
+   "career": "경력",
+   "loc": "서울 역삼",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631367",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "즉시 ~ 연 단위",
+   "client": "",
+   "module": "CO 개컨",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "블루어드",
+   "title": "P사 운영 — CO 개발컨설턴트",
+   "cat": "모듈 개발·운영",
+   "career": "특급",
+   "loc": "경기 성남",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631373#p-seongnam",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01.04 ~ 27.12.31",
+   "client": "P사 (성남)",
+   "module": "CO 개컨",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "블루어드",
+   "title": "S사 운영 — MM 개발컨설턴트 (IMG 설정·개발 가능)",
+   "cat": "모듈 개발·운영",
+   "career": "특급",
+   "loc": "서울 왕십리",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631373#s-wangsimni",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01.04 ~ 27.12.31",
+   "client": "S사 (왕십리)",
+   "module": "MM 개컨",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "비즈리더그룹",
+   "title": "보험사 ERP 운영 — FAM 개발컨설턴트",
+   "cat": "모듈 개발·운영",
+   "career": "중급",
+   "loc": "서울 강남",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631377#insurance-fam",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 ~ (운영)",
+   "client": "보험사",
+   "module": "FAM 개컨",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "티에스컨설팅 외",
+   "title": "S사 미국 롤아웃 — MM 컨설턴트 (미국 3개월·용인 3개월, 자동차 부품 경험 우대)",
+   "cat": "컨설팅",
+   "career": "경력~특급",
+   "loc": "경기 용인",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631372#yongin-mm",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01 초 ~ 약 5~6개월",
+   "client": "S사 (용인)",
+   "module": "MM",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "블루어드",
+   "title": "J사 ERP 구축 — CO 컨설턴트",
+   "cat": "컨설팅",
+   "career": "특급",
+   "loc": "충북 청주",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631373#j-cheongju",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01.15 ~ 28.02.19",
+   "client": "J사 (청주)",
+   "module": "CO",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 SAPjob",
+   "co": "씨와이",
+   "title": "롤인 프로젝트 — FI/TR·CO·MM·기준정보 컨설턴트",
+   "cat": "컨설팅",
+   "career": "경력",
+   "loc": "서울 합정",
+   "due": "",
+   "url": "https://band.us/band/2299352/post/1267631371",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.01.18 ~ 27.07.15 (기준정보 2월 중순 ~ 3개월)",
+   "client": "",
+   "module": "FI·TR·CO·MM·기준정보",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 CY SAP 컨설턴트 소싱",
+   "co": "씨와이",
+   "title": "말레이시아·베트남 법인 롤아웃 — PM(MM 출신), FI·TR·SD·CO·PP 컨설턴트",
+   "cat": "컨설팅",
+   "career": "경력",
+   "loc": "서울 광화문",
+   "due": "",
+   "url": "https://band.us/band/72140236/post/1661",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "27.02 ~ 27.07 (모듈별 2.5~6MM)",
+   "client": "해외법인 롤아웃",
+   "module": "PM · FI·TR·SD·CO·PP",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 CY SAP 컨설턴트 소싱",
+   "co": "씨와이",
+   "title": "안정화 프로젝트 — FI 컨설턴트",
+   "cat": "컨설팅",
+   "career": "경력",
+   "loc": "서울 광화문",
+   "due": "",
+   "url": "https://band.us/band/72140236/post/1659",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "즉시 ~ 27.05 중순",
+   "client": "",
+   "module": "FI",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "src": "밴드 CY SAP 컨설턴트 소싱",
+   "co": "씨와이",
+   "title": "S/4HANA 구축 — SD 컨설턴트",
+   "cat": "컨설팅",
+   "career": "경력",
+   "loc": "서울 마곡",
+   "due": "",
+   "url": "https://band.us/band/72140236/post/1657",
+   "seen": "2027-01-01",
+   "type": "프리랜서",
+   "rate": "협의",
+   "period": "즉시 ~ 3개월",
+   "client": "",
+   "module": "SD",
+   "addedAt": "2027-01-01 12:27",
+   "lastSeen": "2027-01-01"
   }
  ],
  "rateRefs": [
